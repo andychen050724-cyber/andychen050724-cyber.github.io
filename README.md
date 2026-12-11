@@ -1,6 +1,6 @@
 # Personal website
 
-Source for my personal site, served by GitHub Pages at **https://USERNAME.github.io**.
+Source for my personal site, served by GitHub Pages at **https://andychen050724-cyber.github.io**.
 
 Plain HTML, one stylesheet, no build step and no dependencies. Dark mode follows the system
 setting; the layout collapses to a single column below 760px.
@@ -19,8 +19,8 @@ assets/favicon.svg      browser tab icon
 
 1. **Photo** — drop a portrait at `assets/photo.jpg`. A 4:5 image at about 800×1000 px works best;
    the layout crops to that ratio, so a head-and-shoulders shot is enough.
-2. **Username** — replace every `USERNAME` in `index.html` with your GitHub username.
-3. **Email** — replace `your.email@connect.hku.hk` in the Contact section.
+2. **Username** — replace every `andychen050724-cyber` in `index.html` with your GitHub username.
+3. **Email (optional)** — add a `<li>` row back into the contact list if you want one shown.
 
 ## Editing locally
 
