@@ -17,8 +17,7 @@ assets/favicon.svg      browser tab icon
 
 ## Things to replace
 
-1. **Photo** — drop a portrait at `assets/photo.jpg`. A 4:5 image at about 800×1000 px works best;
-   the layout crops to that ratio, so a head-and-shoulders shot is enough.
+1. **Photo** — already in place at `assets/photo.jpg` (4:5, 800×1000). Replace the file to change it.
 2. **Username** — replace every `andychen050724-cyber` in `index.html` with your GitHub username.
 3. **Email (optional)** — add a `<li>` row back into the contact list if you want one shown.
 

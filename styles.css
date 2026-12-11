@@ -147,7 +147,6 @@ h1 {
   object-fit: cover;
   border-radius: 3px;
   background: var(--accent-soft);
-  filter: grayscale(18%);
 }
 
 .portrait::after {
@@ -324,5 +323,5 @@ h1 {
   .card-quiet { background: transparent; }
   .btn { background: var(--ink); color: var(--paper); }
   .btn-ghost { background: transparent; color: var(--ink); }
-  .portrait img { filter: grayscale(10%) brightness(0.94); }
+  .portrait img { filter: brightness(0.92); }
 }
