@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsz Kin Chen — Accounting &amp; Finance, HKU</title>
+<meta name="description" content="Personal website of Tsz Kin Chen, BBA in Accounting and Finance at The University of Hong Kong.">
+<meta property="og:title" content="Tsz Kin Chen">
+<meta property="og:description" content="BBA in Accounting and Finance, The University of Hong Kong.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top">Tsz Kin Chen</a>
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Hong Kong</p>
+      <h1>Tsz Kin Chen<br><span class="h1-sub">Accounting &amp; Finance</span></h1>
+      <p class="lede">
+        Final-year BBA student at The University of Hong Kong. I work at the intersection of
+        financial reporting, valuation and data — turning statements and market data into
+        something a decision can actually rest on.
+      </p>
+      <p class="meta">The University of Hong Kong · BBA (Accounting &amp; Finance) · Class of 2027</p>
+      <p class="cta-row">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </p>
+    </div>
+
+    <figure class="portrait">
+      <img src="assets/photo.jpg" alt="Portrait of Tsz Kin Chen"
+           onerror="this.onerror=null;this.src='assets/placeholder.svg';">
+    </figure>
+  </section>
+
+  <section id="about" class="section">
+    <h2 class="section-label">About</h2>
+    <div class="prose">
+      <p>
+        I am a final-year student reading Accounting and Finance at HKU. Most of what I enjoy sits
+        just past the textbook: how a set of financial statements reflects the economics of a business,
+        how a valuation argument survives contact with real assumptions, and how much of an
+        accounting question is really a data question.
+      </p>
+      <p>
+        Alongside coursework I have worked in fund audit, where I learned to read disclosure notes
+        closely and to be suspicious of a number that looks convenient. I also play for the CSSAUD
+        basketball team, which is where most of my non-academic hours go.
+      </p>
+      <p>
+        This site collects the things I have built — mostly small tools and analyses written to answer
+        a question I could not answer by reading alone.
+      </p>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <h2 class="section-label">Work</h2>
+
+    <div class="work-list">
+    <article class="card">
+      <div class="card-head">
+        <h3>Patent Quality vs. Patent Quantity</h3>
+        <span class="tag">Final project · ACCT3112</span>
+      </div>
+      <p>
+        Which better predicts future stock returns — how many patents a firm holds, or how good they
+        are? An empirical asset-pricing study in R: patent and citation data matched to firm returns,
+        nested model comparisons, quintile portfolios with Fama–French three-factor adjustment, and
+        within-industry regressions testing the innovation-mispricing hypothesis.
+      </p>
+      <p class="card-links">
+        <a class="link" href="final-project/" target="_blank" rel="noopener">Read the report &rarr;</a>
+        <a class="link link-muted" href="https://github.com/USERNAME/final-project" target="_blank" rel="noopener">Source on GitHub</a>
+      </p>
+      <p class="card-note">Group project with Tang Jingcheng and Xue Zixuan.</p>
+    </article>
+
+    <article class="card card-quiet">
+      <div class="card-head">
+        <h3>Coursework &amp; notes</h3>
+        <span class="tag tag-quiet">Ongoing</span>
+      </div>
+      <p>
+        Working papers from financial reporting, corporate finance and econometrics — mostly
+        replication exercises and small models I keep for reference.
+      </p>
+      <p class="card-links">
+        <a class="link link-muted" href="https://github.com/USERNAME" target="_blank" rel="noopener">See all repositories &rarr;</a>
+      </p>
+    </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="section-label">Contact</h2>
+    <div class="prose">
+      <p>
+        The fastest way to reach me is email. I am also on GitHub, where most of the code above lives.
+      </p>
+      <ul class="contact-list">
+        <li><span class="k">Email</span><a href="mailto:your.email@connect.hku.hk">your.email@connect.hku.hk</a></li>
+        <li><span class="k">GitHub</span><a href="https://github.com/USERNAME" target="_blank" rel="noopener">github.com/USERNAME</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>&copy; <span id="year">2026</span> Tsz Kin Chen</span>
+  <span class="footer-note">Built with plain HTML and CSS. Hosted on GitHub Pages.</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
